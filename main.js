@@ -34,7 +34,7 @@
   /* ---------------- theme ---------------- */
   var themeBtn = document.getElementById('themeToggle');
   var themeColor = document.getElementById('themeColor');
-  var THEME_COLORS = { light: '#f4f2ec', dark: '#0c1216' };
+  var THEME_COLORS = { light: '#ffffff', dark: '#071426' };
 
   function applyTheme(theme, persist) {
     root.setAttribute('data-theme', theme);
