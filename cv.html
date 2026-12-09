@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>Mohamed Ahmed Sabeq — Curriculum Vitae</title>
+<style>
+  @page { size: A4; margin: 11mm 12mm 10mm; }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #fff;
+    color: #16202a;
+    font-family: 'Helvetica Neue', Helvetica, Arial, 'DejaVu Sans', sans-serif;
+    font-size: 8.7pt;
+    line-height: 1.34;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -.01em; }
+  p { margin: 0; }
+  ul { margin: 0; padding: 0; list-style: none; }
+  strong { font-weight: 700; }
+  a { color: inherit; text-decoration: none; }
+
+  .steel { color: #12384a; }
+  .copper { color: #b25f38; }
+
+  /* ---------- header ---------- */
+  .head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16mm;
+    padding-bottom: 3.6mm;
+    border-bottom: 2px solid #12384a;
+  }
+  .head h1 { font-size: 19pt; line-height: 1.08; color: #12384a; }
+  .head .role {
+    margin-top: 2.4mm;
+    font-size: 10pt;
+    font-weight: 600;
+    color: #b25f38;
+  }
+  .head .pos {
+    margin-top: 1.6mm;
+    font-size: 8.8pt;
+    color: #46545f;
+    max-width: 92mm;
+  }
+  .contact {
+    text-align: right;
+    font-size: 8.4pt;
+    line-height: 1.62;
+    color: #2b3944;
+    white-space: nowrap;
+  }
+  .contact span { display: block; }
+
+  /* ---------- body ---------- */
+  .body {
+    display: grid;
+    grid-template-columns: 1fr 62mm;
+    gap: 7mm;
+    padding-top: 3.8mm;
+  }
+
+  section { break-inside: auto; }
+  section + section { margin-top: 3.2mm; }
+
+  h2 {
+    font-size: 8.6pt;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: #12384a;
+    padding-bottom: 1mm;
+    border-bottom: 1px solid #d7dbde;
+    margin-bottom: 2.1mm;
+  }
+
+  /* experience */
+  .job { break-inside: avoid; }
+  .job + .job { margin-top: 2.5mm; }
+  .job-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 4mm;
+  }
+  .job h3 { font-size: 9.8pt; }
+  .job .when {
+    font-size: 7.8pt;
+    color: #5d6b76;
+    white-space: nowrap;
+    letter-spacing: .01em;
+  }
+  .job .firm {
+    font-size: 8.8pt;
+    font-weight: 600;
+    color: #b25f38;
+    margin-top: .6mm;
+  }
+  .job ul { margin-top: 1.1mm; }
+  .job li {
+    position: relative;
+    padding-left: 3.4mm;
+    font-size: 8.35pt;
+    line-height: 1.32;
+    color: #2f3d48;
+  }
+  .job li + li { margin-top: .35mm; }
+  .job li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 1.7mm;
+    width: 1.5mm;
+    height: 1.5mm;
+    border: .5pt solid #b25f38;
+    transform: rotate(45deg);
+  }
+
+  .summary { font-size: 8.4pt; color: #2f3d48; }
+  .summary p + p { margin-top: 1.4mm; }
+
+  /* sidebar */
+  .side section + section { margin-top: 3mm; }
+  .side p, .side li { font-size: 8.1pt; color: #2f3d48; }
+  .kv + .kv { margin-top: 1.3mm; }
+  .kv .k { font-weight: 700; font-size: 8.6pt; }
+  .kv .v { color: #55636e; font-size: 8.3pt; }
+
+  .skill + .skill { margin-top: 1.5mm; }
+  .skill-top { display: flex; justify-content: space-between; font-size: 8.4pt; }
+  .skill-top .lvl { color: #b25f38; font-size: 7.6pt; letter-spacing: .06em; text-transform: uppercase; }
+  .track { margin-top: 1mm; height: 1.5mm; background: #e3e6e8; border-radius: 1mm; }
+  .track span { display: block; height: 100%; background: #12384a; border-radius: 1mm; }
+
+  .plain li + li { margin-top: .7mm; }
+  .plain li { position: relative; padding-left: 3mm; }
+  .plain li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 1.5mm;
+    width: 1.2mm;
+    height: 1.2mm;
+    background: #b25f38;
+    border-radius: 50%;
+  }
+
+  .foot {
+    margin-top: 3.4mm;
+    padding-top: 2.2mm;
+    border-top: 1px solid #d7dbde;
+    font-size: 7.6pt;
+    color: #6b7885;
+    display: flex;
+    justify-content: space-between;
+  }
+</style>
+</head>
+<body>
+
+<header class="head">
+  <div>
+    <h1>Mohamed Ahmed Sabeq</h1>
+    <p class="role">Structural Engineer &middot; Team Leader</p>
+    <p class="pos">Structures that hold: hotels, villas, malls and industrial plants, from the technical office to handover.</p>
+  </div>
+  <div class="contact">
+    <span>0120 859 1818</span>
+    <span>0106 646 3603</span>
+    <span>Mohamed_ahmed_224@yahoo.com</span>
+    <span>10th of Ramadan City, Egypt</span>
+    <span>linkedin.com/in/mohamed-ahmed-08733ba7</span>
+  </div>
+</header>
+
+<div class="body">
+
+  <div class="main">
+
+    <section>
+      <h2>Professional overview</h2>
+      <div class="summary">
+        <p>Civil engineer working in structural engineering, currently leading structural work at OKOPLAN Engineering Consultations. Experience runs across structural and finishing packages, technical office drawings and coordination, and site supervision for hotels, residential villas, malls and industrial facilities.</p>
+        <p>That includes finishing and repair packages for operating hotels such as Mangrove El Gouna and Marriott Zamalek, villa and mall packages for Rooya Group, and factory repair and construction for clients including Mondelez (Cadbury), Raya Foods and Elswedy. Works directly with clients, owners and consultants through unit handover.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+
+      <div class="job">
+        <div class="job-top">
+          <h3>Team Leader Structural Engineer</h3>
+          <span class="when">2020 &ndash; Present</span>
+        </div>
+        <p class="firm">OKOPLAN Engineering Consultations</p>
+        <ul>
+          <li><strong>Talal East</strong> &mdash; team leader for the structural works.</li>
+          <li><strong>Hills Oak</strong>, villas and buildings, Rooya Group &mdash; senior structural engineer.</li>
+          <li><strong>Stone Park</strong>, Rooya Group &mdash; senior engineer across site and technical office for the villa and mall packages.</li>
+          <li><strong>Mangrove Hotel, El Gouna (Hurghada)</strong> &mdash; junior structural finishing engineer, site and technical office.</li>
+          <li><strong>Marriott Hotel, Zamalek</strong> &mdash; senior engineer for repair and finishing.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-top">
+          <h3>Site Engineer</h3>
+          <span class="when">Apr 2020 &ndash; Nov 2020</span>
+        </div>
+        <p class="firm">Giza General Contracting</p>
+        <ul>
+          <li><strong>Stone Residents</strong>, Rooya Group &mdash; site engineer and technical office.</li>
+          <li>Coordination with the client and the owner to receive their units.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-top">
+          <h3>Project Manager</h3>
+          <span class="when">Jan 2018 &ndash; Mar 2020</span>
+        </div>
+        <p class="firm">Aman Engineering</p>
+        <ul>
+          <li><strong>Raya Foods factory</strong> &mdash; steel structure repair and maintenance.</li>
+          <li><strong>Basif factory</strong> &mdash; repair works.</li>
+          <li><strong>Askraemeko (Elswedy) factory</strong> &mdash; repair and construction.</li>
+          <li><strong>Lavista City</strong>, New Administrative Capital &mdash; villas project of 365 villas.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-top">
+          <h3>Site Engineer</h3>
+          <span class="when">Dec 2016 &ndash; Dec 2017</span>
+        </div>
+        <p class="firm">Godoko Company</p>
+        <ul>
+          <li><strong>Cadbury (Mondelez International) factory</strong> &mdash; repair and construction.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-top">
+          <h3>Site Engineer &amp; Technical Office</h3>
+          <span class="when">Jul 2016 &ndash; Nov 2016</span>
+        </div>
+        <p class="firm">Almataf Company</p>
+        <ul>
+          <li><strong>Masa Hotel</strong>, New Administrative Capital &mdash; project with Hassan Allam.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-top">
+          <h3>Site Engineer</h3>
+          <span class="when">Dec 2015 &ndash; Jun 2016</span>
+        </div>
+        <p class="firm">Pilling Technology Company (Rowad Modern)</p>
+        <ul>
+          <li><strong>Hafs Elbagour, Minofiya</strong> and <strong>Om Khalefa bridge</strong> &mdash; new Banha to Alexandria road.</li>
+          <li><strong>Nienae bridge</strong> with Petrojet, Ramlet Al Anqib &mdash; bored piles.</li>
+          <li><strong>Society building, Port Said</strong> &mdash; bored piles.</li>
+          <li><strong>Sabal bridge</strong> with Petrojet, Ramlet Al Anqib &mdash; site engineering.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-top">
+          <h3>Site Engineer</h3>
+          <span class="when">Jan 2015 &ndash; Nov 2015</span>
+        </div>
+        <p class="firm">Abo Elmakhadeg Company</p>
+        <ul>
+          <li><strong>Travel Waves company</strong> &mdash; repair and finishing at the tourist village (Prima Life &amp; Sahrm El Naqa), Hurghada.</li>
+        </ul>
+      </div>
+
+    </section>
+
+  </div>
+
+  <aside class="side">
+
+    <section>
+      <h2>Education</h2>
+      <div class="kv">
+        <p class="k">BSc Civil Engineering &amp; Public Works</p>
+        <p class="v">Faculty of Engineering, Tanta University</p>
+        <p class="v">2014</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="skill">
+        <div class="skill-top"><span>AutoCAD</span><span class="lvl">Advanced</span></div>
+        <div class="track"><span style="width:92%"></span></div>
+      </div>
+      <div class="skill">
+        <div class="skill-top"><span>MS Office</span><span class="lvl">Proficient</span></div>
+        <div class="track"><span style="width:80%"></span></div>
+      </div>
+      <div class="skill">
+        <div class="skill-top"><span>BIM</span><span class="lvl">Beginner</span></div>
+        <div class="track"><span style="width:38%"></span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Languages</h2>
+      <div class="kv">
+        <p class="k">Arabic</p>
+        <p class="v">Mother tongue</p>
+      </div>
+      <div class="kv">
+        <p class="k">English</p>
+        <p class="v">Good in reading, writing and speaking</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Development</h2>
+      <ul class="plain">
+        <li>AutoCAD</li>
+        <li>NLP Diploma</li>
+        <li>Planning</li>
+        <li>Time management</li>
+        <li>Self-motivation</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Training</h2>
+      <div class="kv">
+        <p class="k">Hassan Allam Construction</p>
+        <p class="v">Site training, 15 Aug &ndash; 15 Sep 2013</p>
+      </div>
+      <div class="kv">
+        <p class="k">Mokhtar Ibrahim (Egyptian Contracting)</p>
+        <p class="v">Lift station, 10 Jul &ndash; 10 Aug 2012, and 2011</p>
+      </div>
+      <div class="kv">
+        <p class="k">Emaar Delta Construction</p>
+        <p class="v">Training, 9 &ndash; 30 Jan 2014</p>
+      </div>
+      <div class="kv">
+        <p class="k">Consultant office</p>
+        <p class="v">Two months on a seven-storey building</p>
+      </div>
+      <div class="kv">
+        <p class="k">Villa supervision</p>
+        <p class="v">Site engineer supervising a villa of three floors</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Personal strengths</h2>
+      <ul class="plain">
+        <li>Communication &amp; sociability</li>
+        <li>Analytical problem solving</li>
+        <li>Fast learner of new technologies</li>
+        <li>Teamwork &amp; leadership</li>
+        <li>Planning</li>
+        <li>Works well under pressure</li>
+        <li>Ambitious &amp; self-motivated</li>
+        <li>Research</li>
+      </ul>
+    </section>
+
+  </aside>
+</div>
+
+<footer class="foot">
+  <span>Mohamed Ahmed Sabeq &middot; Structural Engineer</span>
+  <span>mohamedadelabdoo.github.io/mohamed-ahmed-sabeq</span>
+</footer>
+
+</body>
+</html>
